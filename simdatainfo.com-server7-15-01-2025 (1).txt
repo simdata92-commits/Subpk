@@ -515,7 +515,7 @@
     </div>
     
     <div class="whatsapp-contact">
-        <a href="https://wa.me/+923704048793" target="_blank">Contact us on WhatsApp</a>
+        <a href="https://wa.me/+923190666061" target="_blank">Contact us on WhatsApp</a>
     </div>
     
     <!-- Articles Section -->
@@ -532,7 +532,7 @@
     <!--</div>-->
 
     <!--<div class="whatsapp-contact">-->
-    <!--    <a href="https://wa.me/+923704048793" target="_blank">Contact us on WhatsApp</a>-->
+    <!--    <a href="https://wa.me/+923190666061" target="_blank">Contact us on WhatsApp</a>-->
     <!--</div>-->
     
     
@@ -542,7 +542,7 @@
     <!--</footer>-->
 
     <!-- WhatsApp Icon -->
-    <!--<a href="https://wa.me/923704048793" class="whatsapp-icon">-->
+    <!--<a href="https://wa.me/923190666061" class="whatsapp-icon">-->
     <!--    <i class="fab fa-whatsapp" style="color: white; font-size: 24px;"></i>-->
     <!--</a>-->
 </body>
